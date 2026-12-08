@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1424-diagonal-traverse-ii](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/1424-diagonal-traverse-ii) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/1480-running-sum-of-1d-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
