@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3983-subsequence-after-one-replacement) |
 ## Number Theory
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Gauravsainiiii/DSA_QUESTION/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
